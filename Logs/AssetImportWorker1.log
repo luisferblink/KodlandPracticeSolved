@@ -1,0 +1,1756 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.55f1 (9f374180d209) revision 10434369'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit ProfessionalN' Language: 'es' Physical Memory: 15238 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.55f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+D:/GitHub/KodlandPracticeSolved
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+61065
+Successfully changed project path to: D:/GitHub/KodlandPracticeSolved
+D:/GitHub/KodlandPracticeSolved
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [19336]  Target information:
+
+Player connection [19336]  * "[IP] 192.168.1.13 [Port] 0 [Flags] 2 [Guid] 2957129157 [EditorId] 2957129157 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-B7M7A7L) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19336] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19336] Host joined alternative multi-casting on [225.0.0.222:34997]...
+[PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.55f1 (9f374180d209)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/GitHub/KodlandPracticeSolved/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) HD Graphics 4600 (ID=0x412)
+    Vendor:   Intel
+    VRAM:     2048 MB
+    Driver:   20.19.15.5171
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56472
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.55f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.038864 seconds.
+- Loaded All Assemblies, in  0.737 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 463 ms
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.989 seconds
+Domain Reload Profiling: 1719ms
+	BeginReloadAssembly (218ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (56ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (153ms)
+	LoadAllAssembliesAndSetupDomain (287ms)
+		LoadAssemblies (213ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (281ms)
+			TypeCache.Refresh (278ms)
+				TypeCache.ScanAssembly (251ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (989ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (911ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (614ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (203ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.511 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.677 seconds
+Domain Reload Profiling: 1181ms
+	BeginReloadAssembly (316ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (16ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (62ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (53ms)
+		LoadAssemblies (193ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (42ms)
+			TypeCache.Refresh (36ms)
+				TypeCache.ScanAssembly (22ms)
+			ScanForSourceGeneratedMonoScriptInfo (2ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (678ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (458ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (47ms)
+			SetLoadedEditorAssemblies (13ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (249ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (25ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 227 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3 unused Assets / (49.4 KB). Loaded Objects now: 716.
+Memory consumption went from 63.5 MB to 63.4 MB.
+Total: 4.950000 ms (FindLiveObjects: 0.100100 ms CreateObjectMapping: 0.019700 ms MarkObjects: 4.722600 ms  DeleteObjects: 0.105800 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 10548.253804 seconds.
+  path: Assets/Bullet.cs
+  artifactKey: Guid(f1d9e6cdb1eec694494f340e86748411) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Bullet.cs using Guid(f1d9e6cdb1eec694494f340e86748411) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'a9dbb0fb85163c9f00fe6f5feaa16ccc') in 0.003270 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scripts
+  artifactKey: Guid(7e1c63a04731ea54d85446b06f9e94b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts using Guid(7e1c63a04731ea54d85446b06f9e94b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '6e0f27e044dc397d5964422991687df1') in 0.000905 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.331 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.545 seconds
+Domain Reload Profiling: 871ms
+	BeginReloadAssembly (199ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (52ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (18ms)
+		LoadAssemblies (141ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (1ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (546ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (358ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (48ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (71ms)
+			ProcessInitializeOnLoadAttributes (179ms)
+			ProcessInitializeOnLoadMethodAttributes (29ms)
+			AfterProcessingInitializeOnLoad (24ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 221 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (22.8 KB). Loaded Objects now: 716.
+Memory consumption went from 62.7 MB to 62.7 MB.
+Total: 5.370800 ms (FindLiveObjects: 0.095700 ms CreateObjectMapping: 0.016000 ms MarkObjects: 5.182000 ms  DeleteObjects: 0.074600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PlayerLook.cs: 742980dedf103c64f7bd44b69ebf6e19 -> 1c08bcbe2e7809a693bda7486da6998d
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Bullet.cs: 48ff13ede6c310cc0acf4a30e818a1de -> a4f5918e799041ba1f6608f13912eb8b
+  custom:scripting/monoscript/fileName/PlayerController.cs: 5b090d859ab09be631dc3b0f203f9571 -> d93a52a180fbbe603a59e9aa6da73c83
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: b2d0a0dd9bea968473e79bba7ee22fa4 -> 6e8ec22ff8037a52c54868b3ee4e8bf2
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (3.1 KB). Loaded Objects now: 716.
+Memory consumption went from 59.6 MB to 59.6 MB.
+Total: 4.415900 ms (FindLiveObjects: 0.105300 ms CreateObjectMapping: 0.041200 ms MarkObjects: 4.234700 ms  DeleteObjects: 0.032800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PlayerLook.cs: 742980dedf103c64f7bd44b69ebf6e19 -> 1c08bcbe2e7809a693bda7486da6998d
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Bullet.cs: 48ff13ede6c310cc0acf4a30e818a1de -> a4f5918e799041ba1f6608f13912eb8b
+  custom:scripting/monoscript/fileName/PlayerController.cs: 5b090d859ab09be631dc3b0f203f9571 -> d93a52a180fbbe603a59e9aa6da73c83
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: b2d0a0dd9bea968473e79bba7ee22fa4 -> 6e8ec22ff8037a52c54868b3ee4e8bf2
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (3.1 KB). Loaded Objects now: 716.
+Memory consumption went from 59.6 MB to 59.6 MB.
+Total: 5.246700 ms (FindLiveObjects: 0.116400 ms CreateObjectMapping: 0.072000 ms MarkObjects: 5.032800 ms  DeleteObjects: 0.024300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PlayerLook.cs: 742980dedf103c64f7bd44b69ebf6e19 -> 1c08bcbe2e7809a693bda7486da6998d
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Bullet.cs: 48ff13ede6c310cc0acf4a30e818a1de -> a4f5918e799041ba1f6608f13912eb8b
+  custom:scripting/monoscript/fileName/PlayerController.cs: 5b090d859ab09be631dc3b0f203f9571 -> d93a52a180fbbe603a59e9aa6da73c83
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: b2d0a0dd9bea968473e79bba7ee22fa4 -> 6e8ec22ff8037a52c54868b3ee4e8bf2
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (3.1 KB). Loaded Objects now: 716.
+Memory consumption went from 59.6 MB to 59.6 MB.
+Total: 6.823700 ms (FindLiveObjects: 0.149100 ms CreateObjectMapping: 0.023000 ms MarkObjects: 6.626200 ms  DeleteObjects: 0.024100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/PlayerLook.cs: 742980dedf103c64f7bd44b69ebf6e19 -> 1c08bcbe2e7809a693bda7486da6998d
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Bullet.cs: 48ff13ede6c310cc0acf4a30e818a1de -> a4f5918e799041ba1f6608f13912eb8b
+  custom:scripting/monoscript/fileName/PlayerController.cs: 5b090d859ab09be631dc3b0f203f9571 -> d93a52a180fbbe603a59e9aa6da73c83
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: b2d0a0dd9bea968473e79bba7ee22fa4 -> 6e8ec22ff8037a52c54868b3ee4e8bf2
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 292.047136 seconds.
+  path: Assets/Materials/Brick_Red - Copy.mat
+  artifactKey: Guid(5d9295d264a9d004dbfcbb6bc52ffe9d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/Brick_Red - Copy.mat using Guid(5d9295d264a9d004dbfcbb6bc52ffe9d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'f5d47e9d7b28fe62d0eb623022b22064') in 0.183920 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Materials/Red.mat
+  artifactKey: Guid(a1972b8c13e2d7f4b81d71b29d199439) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/Red.mat using Guid(a1972b8c13e2d7f4b81d71b29d199439) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '07ef2fdea32e920b5e79537be6c7bf5e') in 0.026767 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Materials/Chipboard.mat
+  artifactKey: Guid(f507cb75df1a2d54fa54b32d9989ff65) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/Chipboard.mat using Guid(f507cb75df1a2d54fa54b32d9989ff65) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'fbd0a824874ade0fe06db0d6ab2c41bc') in 0.020057 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpen_SE.png
+  artifactKey: Guid(ca1eb055407dcdd49a6a4d47efdeaf17) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpen_SE.png using Guid(ca1eb055407dcdd49a6a4d47efdeaf17) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '297a6c5dd3fd9d3c50820754bcae148a') in 0.164146 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/alien_NW.png
+  artifactKey: Guid(4f5f81b028556e64ea9429ad8e55c4f5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/alien_NW.png using Guid(4f5f81b028556e64ea9429ad8e55c4f5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '57f8b6573a60e91278bb882cbb245890') in 0.084146 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/craterLarge_SE.png
+  artifactKey: Guid(de0ccf070eb44234ea3798dfa620ed50) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/craterLarge_SE.png using Guid(de0ccf070eb44234ea3798dfa620ed50) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7388486117b1cfef57e00ddc6c6fff24') in 0.079619 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Models/Kenney Character Assets/Models/characterSmall.fbx
+  artifactKey: Guid(cabf1857eec6dd243b25ec67651631ca) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/Kenney Character Assets/Models/characterSmall.fbx using Guid(cabf1857eec6dd243b25ec67651631ca) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '2b47c1048f2c24452ec80318c697fa6b') in 0.111015 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 128
+========================================================================
+Received Import Request.
+  Time since last request: 0.000113 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/alien_S.png
+  artifactKey: Guid(3cb5edccdf4626241aa1fa4266e26212) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/alien_S.png using Guid(3cb5edccdf4626241aa1fa4266e26212) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '5f0e4cdfb2ec51836c284fdc0b503908') in 0.039810 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/barrelLarge_SW.png
+  artifactKey: Guid(9fb2ff3ad41324e44b3e576f937d7a8f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/barrelLarge_SW.png using Guid(9fb2ff3ad41324e44b3e576f937d7a8f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd7318b0af86e929e9e02378e9a45aeb7') in 0.085598 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/craterLarge_NE.png
+  artifactKey: Guid(856adee2c1b64514fa33d76dc1337af2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/craterLarge_NE.png using Guid(856adee2c1b64514fa33d76dc1337af2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '0da19ab149573fb0376aad4697a444e0') in 0.056116 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Materials/player2.mat
+  artifactKey: Guid(551c8ee73c30e35469b8715906c59212) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/player2.mat using Guid(551c8ee73c30e35469b8715906c59212) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '47ae53fe5341b04afd841efad8a57480') in 0.045290 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/TerrainTextures/sand_albedo.tif
+  artifactKey: Guid(6bcc65b7c6e3a0b448d7801bfc56842f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/TerrainTextures/sand_albedo.tif using Guid(6bcc65b7c6e3a0b448d7801bfc56842f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '17ba3d5ec0b95e7cd89c7ca2009fec81') in 0.061206 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorner_NE.png
+  artifactKey: Guid(81aea7d17c8d0314191ebaa7ca1857c6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorner_NE.png using Guid(81aea7d17c8d0314191ebaa7ca1857c6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ab2e37b8d9feae2f4e350ae217402b43') in 0.062277 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridor_NW.png
+  artifactKey: Guid(81a30ce921767b4419b5ebe83d3370f8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridor_NW.png using Guid(81a30ce921767b4419b5ebe83d3370f8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '457c54f7b01489a3939082b96d1c2cea') in 0.059516 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Models/Weapons/ammo_machinegun.obj
+  artifactKey: Guid(f6f9cbe8c064c444eb97e80e2d2135e3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/Weapons/ammo_machinegun.obj using Guid(f6f9cbe8c064c444eb97e80e2d2135e3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7b8da4d782d45363c3f2f4674ce07f88') in 0.044642 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Models/Kenney Character Assets/Skins/alienA.png
+  artifactKey: Guid(817c8b9c35ca5f649b1d3be3a71987cc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/Kenney Character Assets/Skins/alienA.png using Guid(817c8b9c35ca5f649b1d3be3a71987cc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1cdbacd07eba7735c1ef07af80e57613') in 0.052459 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameHighTile_NE.png
+  artifactKey: Guid(18e37ec6208c9f347b1410e3a8dad312) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameHighTile_NE.png using Guid(18e37ec6208c9f347b1410e3a8dad312) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '148fc156e9e154aef0b35aaf52c79a14') in 0.111329 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000155 seconds.
+  path: Assets/Materials/FrontColor.mat
+  artifactKey: Guid(ce52ee3f2bf219949a94cf7c2bceedf0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/FrontColor.mat using Guid(ce52ee3f2bf219949a94cf7c2bceedf0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '54447561079283b89dc85e006ffb1c54') in 0.027472 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridor_SE.png
+  artifactKey: Guid(b49f26cfe41ac324f9a722fb9782c9d7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridor_SE.png using Guid(b49f26cfe41ac324f9a722fb9782c9d7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c34aeb23633ae984f6ba6ca56e01c056') in 0.074668 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameHigh_SE.png
+  artifactKey: Guid(8010c1c4729451241a2c52334c791330) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameHigh_SE.png using Guid(8010c1c4729451241a2c52334c791330) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '6adaa1fac3c4c3b3f25752ed9fb0d1ec') in 0.043389 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000122 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/groundTileRough_SE.png
+  artifactKey: Guid(1303ece0b2c85ed4099c4788ec42f283) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/groundTileRough_SE.png using Guid(1303ece0b2c85ed4099c4788ec42f283) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '58825e7f98f02153545e02055afe8b79') in 0.050281 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/laserSabelOff_NE.png
+  artifactKey: Guid(dfa30f0cd53b2204f86e957540f3f122) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/laserSabelOff_NE.png using Guid(dfa30f0cd53b2204f86e957540f3f122) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '4a54f003e57c846bd4a56ef6dbec30d3') in 0.039618 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/laserSabel_SE.png
+  artifactKey: Guid(a68ae76c135439d45b90202fb9e8ce1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/laserSabel_SE.png using Guid(a68ae76c135439d45b90202fb9e8ce1f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7d015237cb7b75189e12c37aa50fef32') in 0.036628 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Materials/Brown.mat
+  artifactKey: Guid(b6b260a22f09ace4e9db64087819923f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/Brown.mat using Guid(b6b260a22f09ace4e9db64087819923f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'a997d64e41a81b0b7e252dbec25b5b11') in 0.036447 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000156 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/alien_NE.png
+  artifactKey: Guid(d91b52491a60aff41917f6d8fa718fe8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/alien_NE.png using Guid(d91b52491a60aff41917f6d8fa718fe8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '3c2ec81aaf313dd6f3e722fba26e099d') in 0.049522 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/crater_SE.png
+  artifactKey: Guid(3d62b63728a3e6b45b409e13c669c961) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/crater_SE.png using Guid(3d62b63728a3e6b45b409e13c669c961) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ed1bcafa0c40292b917ac57153a20f33') in 0.061779 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000107 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/itemWeapon_NW.png
+  artifactKey: Guid(df90f123d38daf84e9067ee5e34bf165) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/itemWeapon_NW.png using Guid(df90f123d38daf84e9067ee5e34bf165) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd102b647571218cb7a27860ad772d481') in 0.058760 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/groundTile_NW.png
+  artifactKey: Guid(7cac12171bd31844b81f34ee0848cd5d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/groundTile_NW.png using Guid(7cac12171bd31844b81f34ee0848cd5d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c9d33ba01bd181e467201e9e94fd2e1d') in 0.057556 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/barrel_SE.png
+  artifactKey: Guid(fe5fb29d786e5b242ad25f2e8a1b1422) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/barrel_SE.png using Guid(fe5fb29d786e5b242ad25f2e8a1b1422) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '95b746dd9481bd923a2c0d7c3fe61e76') in 0.043480 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpenEnd_NW.png
+  artifactKey: Guid(129aa1da91c35aa488aaaa6fd1e43e04) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpenEnd_NW.png using Guid(129aa1da91c35aa488aaaa6fd1e43e04) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd762f2d1fa06489c81cfbf18792ae9fb') in 0.058783 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/TerrainTextures/moss_normal.tif
+  artifactKey: Guid(67a70a78d678fb649b5c703cd7dc85c1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/TerrainTextures/moss_normal.tif using Guid(67a70a78d678fb649b5c703cd7dc85c1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '8a91a9aac6b263d3a7523e7f9d1e8258') in 0.048147 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameLowTile_SW.png
+  artifactKey: Guid(ff9042d03d3f9e34fad52d97992e2ded) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameLowTile_SW.png using Guid(ff9042d03d3f9e34fad52d97992e2ded) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '9882fb96313bb87bb8b2cb12f54dea64') in 0.045910 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/console_NW.png
+  artifactKey: Guid(9114f8ccce6608c4f8232a9a6f120e76) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/console_NW.png using Guid(9114f8ccce6608c4f8232a9a6f120e76) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '28fd18d8b2e16d29a8eea2371379e765') in 0.057070 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000181 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructure_NE.png
+  artifactKey: Guid(affada1d3eb50f841afd8fd841f4562a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructure_NE.png using Guid(affada1d3eb50f841afd8fd841f4562a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '6f04b049700799c1c3f08a758ca268f3') in 0.042799 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileConnectCenter_NE.png
+  artifactKey: Guid(2648613bdabf2cd4a87315388fa0aa00) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileConnectCenter_NE.png using Guid(2648613bdabf2cd4a87315388fa0aa00) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '9c85aba4b9dafc6b7cd7223c3e6a2a3c') in 0.034645 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructureBottom_SW.png
+  artifactKey: Guid(134493914ac3ba74892da64bf0161a82) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructureBottom_SW.png using Guid(134493914ac3ba74892da64bf0161a82) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '08762296254c88da68b1f9a142ed7a55') in 0.061156 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructureCross_SE.png
+  artifactKey: Guid(807d672ef20b94948ae3ac74aae22395) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructureCross_SE.png using Guid(807d672ef20b94948ae3ac74aae22395) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '05a73f5ef588ffec1dd9a735adab9e73') in 0.039263 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructureBottom_NE.png
+  artifactKey: Guid(a7be38c0adf74c943af35b81bcfe857f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructureBottom_NE.png using Guid(a7be38c0adf74c943af35b81bcfe857f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'fc474dc242307fc4f103d44042e2a33d') in 0.075247 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000115 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructureCross_NE.png
+  artifactKey: Guid(4e429e7fde4fd3e4d8d254606c9749d1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructureCross_NE.png using Guid(4e429e7fde4fd3e4d8d254606c9749d1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '53f9e822179c56cb849c6018d093f2c5') in 0.064684 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorner_NW.png
+  artifactKey: Guid(028aa889e5680c147a85ffc0b4d81907) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorner_NW.png using Guid(028aa889e5680c147a85ffc0b4d81907) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '2c6925ccf92322607bc36c79a30d05e9') in 0.071346 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingOpen_NW.png
+  artifactKey: Guid(24247fafc5310854ead33e20ae51fc4d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingOpen_NW.png using Guid(24247fafc5310854ead33e20ae51fc4d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '54c97e1572810fd7dacf1c08f6b5dc54') in 0.047697 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpenEnd_NE.png
+  artifactKey: Guid(a00f1e2c82090ab44a4396e733c01477) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpenEnd_NE.png using Guid(a00f1e2c82090ab44a4396e733c01477) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'e9704113aa8c3bc2d622d7a433a877b9') in 0.065893 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Materials/Cobalt.mat
+  artifactKey: Guid(979617380828bb145b74b4358d5ecd16) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/Cobalt.mat using Guid(979617380828bb145b74b4358d5ecd16) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c07ffa3c2e507960621c24a26eddc9e0') in 0.031494 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructure_SW.png
+  artifactKey: Guid(c3344230b980ac4469433e08fb59eafc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructure_SW.png using Guid(c3344230b980ac4469433e08fb59eafc) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'e8ea6a13718f6a747851ecba7e03d0b8') in 0.045253 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000197 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameLow_NW.png
+  artifactKey: Guid(964d78edd67977046a1c10ef30c59486) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameLow_NW.png using Guid(964d78edd67977046a1c10ef30c59486) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'deaef956db652c9535406cf958d78b08') in 0.040360 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileConnectSide_SE.png
+  artifactKey: Guid(60c889a7ea2e28a4184bf6ecd47dc478) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileConnectSide_SE.png using Guid(60c889a7ea2e28a4184bf6ecd47dc478) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '4261d45e81b53855c3b6290e91839db2') in 0.070486 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileConnectStraight_SE.png
+  artifactKey: Guid(84054cb5c8af1a141b2053b232a7b72e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileConnectStraight_SE.png using Guid(84054cb5c8af1a141b2053b232a7b72e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '51cdfbb35e4b8119be984664e2f6ad4d') in 0.045280 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameLow_NE.png
+  artifactKey: Guid(90075d4c322070b478794af14cf797a7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameLow_NE.png using Guid(90075d4c322070b478794af14cf797a7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '85b553261470d348f902eebf2916ee85') in 0.039801 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/crater_NW.png
+  artifactKey: Guid(7fe362c650f4b8e4a94b4a0dbf94ea77) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/crater_NW.png using Guid(7fe362c650f4b8e4a94b4a0dbf94ea77) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '43244cb98563d9b7dacddee0466a5c74') in 0.060884 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000163 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameLowTile_NW.png
+  artifactKey: Guid(9485376f5c80862429fcec6131f4935c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameLowTile_NW.png using Guid(9485376f5c80862429fcec6131f4935c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c324843d521772370941ae20421bbe12') in 0.051258 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/alien_E.png
+  artifactKey: Guid(565b6a12357a5be4e9aae34c0f68d585) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/alien_E.png using Guid(565b6a12357a5be4e9aae34c0f68d585) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'b998056bab17edcfd0ad27ab169efb4e') in 0.038346 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/alien_N.png
+  artifactKey: Guid(6c5cf7249806585439992897e93e1994) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/alien_N.png using Guid(6c5cf7249806585439992897e93e1994) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd2690ed4ab72c93dccacccc134ab5a1b') in 0.034514 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/consoleCorner_NE.png
+  artifactKey: Guid(82d28fe0801241548a2dfdf853723c60) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/consoleCorner_NE.png using Guid(82d28fe0801241548a2dfdf853723c60) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '22d7f0242e6cbb644296e4d1595ed573') in 0.063615 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/itemWeapon_SE.png
+  artifactKey: Guid(a6cef9b587c5e6549880daf2bae1a8cf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/itemWeapon_SE.png using Guid(a6cef9b587c5e6549880daf2bae1a8cf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '85a593332c6cff5ede132d2385ed46d3') in 0.049994 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpen_NE.png
+  artifactKey: Guid(b05952344eacc1c4182aa9fd3bdf495b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpen_NE.png using Guid(b05952344eacc1c4182aa9fd3bdf495b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'e3cb49a5f0f9020b67586026a3218f13') in 0.038160 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpenEnd_SW.png
+  artifactKey: Guid(a496edf438a1ad8489dbba689056a595) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridorOpenEnd_SW.png using Guid(a496edf438a1ad8489dbba689056a595) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ad710d8565fac025b00ad49344a131c2') in 0.059785 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/laserSabelOff_SW.png
+  artifactKey: Guid(ea6c0c71fed4ff14487be67833441efb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/laserSabelOff_SW.png using Guid(ea6c0c71fed4ff14487be67833441efb) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd9ab22431915d536265a46538b04ca69') in 0.053588 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/groundTileRough_NE.png
+  artifactKey: Guid(be1d84645d761c749a283325895e59d4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/groundTileRough_NE.png using Guid(be1d84645d761c749a283325895e59d4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'cc12cf81ba4f8f2628da64a530211134') in 0.055005 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileDouble_SW.png
+  artifactKey: Guid(8be71f79b98e61f4caf5f563f0672652) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileDouble_SW.png using Guid(8be71f79b98e61f4caf5f563f0672652) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '945fdbf2317cb8c1d0b95a4c752f657e') in 0.058116 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileDouble_NW.png
+  artifactKey: Guid(13300faec4e81ab4e9d67ae16a52182e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileDouble_NW.png using Guid(13300faec4e81ab4e9d67ae16a52182e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '061b2cfe700087df8de02f7fcdedaadc') in 0.061409 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileCorner_NE.png
+  artifactKey: Guid(141a2d521891e554c9a9f275912d6113) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileCorner_NE.png using Guid(141a2d521891e554c9a9f275912d6113) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '65aaa07bad141ad227ab701d7a7f0a07') in 0.038664 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000200 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileDouble_NE.png
+  artifactKey: Guid(62f049801bcd53043804c7e27a3a416e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileDouble_NE.png using Guid(62f049801bcd53043804c7e27a3a416e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ab6ec7d470eafb670772041812206023') in 0.054380 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTile_SE.png
+  artifactKey: Guid(9fc27b9b4cf1f4842a45d1e5205c6d8c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTile_SE.png using Guid(9fc27b9b4cf1f4842a45d1e5205c6d8c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'fa46c5a22dcb1382d160ab92e681afa9') in 0.043315 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructureBottom_NW.png
+  artifactKey: Guid(2c87da0bc161d6042a99f32733ae496a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructureBottom_NW.png using Guid(2c87da0bc161d6042a99f32733ae496a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'b9b277cb8c732784d48e7f94e40060e1') in 0.048206 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Materials/Gray3.mat
+  artifactKey: Guid(2fbdfdb38a44c4843b0cf280bf2f52c6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Materials/Gray3.mat using Guid(2fbdfdb38a44c4843b0cf280bf2f52c6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'e116200662d0e8eb8d43d34d66f72e06') in 0.048553 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileCorner_SW.png
+  artifactKey: Guid(ca29c420737214e42bc8e66523663ac1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileCorner_SW.png using Guid(ca29c420737214e42bc8e66523663ac1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c6f0532cd417e92ee951228931033213') in 0.035443 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileCorner_SE.png
+  artifactKey: Guid(cefe402a75967b04a808bab52d03c420) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileCorner_SE.png using Guid(cefe402a75967b04a808bab52d03c420) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'f117e77fc9ff2cdbbee1f0bed5906210') in 0.042239 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/buildingCorridor_NE.png
+  artifactKey: Guid(34aadbd0d40f9174a87374c3f07cf43b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/buildingCorridor_NE.png using Guid(34aadbd0d40f9174a87374c3f07cf43b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'dcfadb483b84ec04b249d3f75392885f') in 0.043642 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000090 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalStructure_SE.png
+  artifactKey: Guid(434f533421d1c4f42a483ff74bdf0ba4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalStructure_SE.png using Guid(434f533421d1c4f42a483ff74bdf0ba4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '75ab3ba145779fc1ff29020b92363bd0') in 0.052760 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeOpening_SE.png
+  artifactKey: Guid(39eb6fa9b1e6867448fe9aee8eed085c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeOpening_SE.png using Guid(39eb6fa9b1e6867448fe9aee8eed085c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '48b984ae94091da344b2d42156e1142d') in 0.046265 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/meteorFull_SE.png
+  artifactKey: Guid(ab887b13becee254da7f163cc5f1357a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/meteorFull_SE.png using Guid(ab887b13becee254da7f163cc5f1357a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '9ff69e403d2965cd8b7c6f55ead6bae8') in 0.043819 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeOpening_NE.png
+  artifactKey: Guid(fc4ba5987928cca46a66e7c47c1c7ffd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeOpening_NE.png using Guid(fc4ba5987928cca46a66e7c47c1c7ffd) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '18e55bfaf267c9a98c5394bfb8f5d036') in 0.049008 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeCornerDiagonal_SW.png
+  artifactKey: Guid(91b12ffd8ebfc6f4ba11aebfa6845055) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeCornerDiagonal_SW.png using Guid(91b12ffd8ebfc6f4ba11aebfa6845055) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd8ffed5d7e7501bcd34725c683d1fbbb') in 0.043873 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/groundTileRough_NW.png
+  artifactKey: Guid(ae059842222690848bd344eef68cc4f9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/groundTileRough_NW.png using Guid(ae059842222690848bd344eef68cc4f9) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'cc3c0f57f550b251ca296b7880e569da') in 0.051453 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/meteorFullRound_SW.png
+  artifactKey: Guid(b1ed8208e074a1b4ca7946a93d3e3bb4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/meteorFullRound_SW.png using Guid(b1ed8208e074a1b4ca7946a93d3e3bb4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'b7fe5f65c5608e6388f85c90aef8241a') in 0.045865 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/astronaut_NE.png
+  artifactKey: Guid(da2c2018e5983c74cbf3e61943d6c448) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/astronaut_NE.png using Guid(da2c2018e5983c74cbf3e61943d6c448) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '416e329f290693c4cbca2cae4cb4e9f2') in 0.069348 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/frameLow_SW.png
+  artifactKey: Guid(9e0ce66b95ff4524dbfdda08c4138f3d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/frameLow_SW.png using Guid(9e0ce66b95ff4524dbfdda08c4138f3d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '3b94739154e6e81347d275ed930c404d') in 0.036714 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileLarge_SE.png
+  artifactKey: Guid(b2c69f37a9be80a4db76dac2f0ee5364) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileLarge_SE.png using Guid(b2c69f37a9be80a4db76dac2f0ee5364) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c1d03e5f18f132c188aed556ec426454') in 0.048772 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeCornerDiagonal_NE.png
+  artifactKey: Guid(5d9503d91d8dd724791d1326ab7695cf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeCornerDiagonal_NE.png using Guid(5d9503d91d8dd724791d1326ab7695cf) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'dac73410d04a4edd88b0e30dae27ed71') in 0.045086 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/groundTile_NE.png
+  artifactKey: Guid(8ba0dabc4b052e346bc4753e6309d931) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/groundTile_NE.png using Guid(8ba0dabc4b052e346bc4753e6309d931) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c117f92f4430ccdf522cbf73636977ea') in 0.040942 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/barrel_NW.png
+  artifactKey: Guid(d6661aac6094b2e499fe7db9a4d40ef6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/barrel_NW.png using Guid(d6661aac6094b2e499fe7db9a4d40ef6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ea221a0732e4f4a34e6da3c9ecdda231') in 0.045217 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeCornerDiagonal_SE.png
+  artifactKey: Guid(7ff25370269eedc4bb049d6fbf46d4d3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeCornerDiagonal_SE.png using Guid(7ff25370269eedc4bb049d6fbf46d4d3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'fad48ea6d21b6dd7d2c02764e87de6b7') in 0.041378 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStand_NE.png
+  artifactKey: Guid(0732e4483994b5142ad6064426b22c4f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStand_NE.png using Guid(0732e4483994b5142ad6064426b22c4f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '99b9bf9cc868183a471d768b313047a4') in 0.054712 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStraight_NE.png
+  artifactKey: Guid(7602d6a669edebc41aa4f04c622aa55e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStraight_NE.png using Guid(7602d6a669edebc41aa4f04c622aa55e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1ecdd421be776405f2cc87b058e1f570') in 0.064890 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStandStraightLiner_SE.png
+  artifactKey: Guid(a0743928959fd394a80810480fda3e34) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStandStraightLiner_SE.png using Guid(a0743928959fd394a80810480fda3e34) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '0e3323c320c9d5623c3bfb4e0a7c5d72') in 0.043368 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeRamp_SW.png
+  artifactKey: Guid(9ae48a6be5ea6f449bec56074bef7e8d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeRamp_SW.png using Guid(9ae48a6be5ea6f449bec56074bef7e8d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '26229b71e7b29bb4cbfefae31963bcc4') in 0.043662 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStand_NW.png
+  artifactKey: Guid(bbf0d80831dbb004ab100811f78ea8fe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStand_NW.png using Guid(bbf0d80831dbb004ab100811f78ea8fe) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'fff83ddbd85287cecb796302d9a489ba') in 0.064635 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStraightLiner_SW.png
+  artifactKey: Guid(1df1c69f95976b34b92921ac88e1247a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStraightLiner_SW.png using Guid(1df1c69f95976b34b92921ac88e1247a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ed8dfdcb902a3d3d21e3700a957f4201') in 0.055802 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStandStraightLiner_NE.png
+  artifactKey: Guid(b72688a536d11ae4ca1275fc1bd1b511) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStandStraightLiner_NE.png using Guid(b72688a536d11ae4ca1275fc1bd1b511) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'bead977c19df226be364b0a459e939dc') in 0.047540 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStandStraightLiner_NW.png
+  artifactKey: Guid(1fe83ea6bdcf66646a13fedeeb631d88) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStandStraightLiner_NW.png using Guid(1fe83ea6bdcf66646a13fedeeb631d88) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '5f9b1fa0b5f43606ef3073220de07875') in 0.055257 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/consoleCorner_NW.png
+  artifactKey: Guid(9417597f56c9b304d9758c88b53e16d0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/consoleCorner_NW.png using Guid(9417597f56c9b304d9758c88b53e16d0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7c80db43b773bf83a23a003fedb28dbd') in 0.057639 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scripts/Bullet.cs
+  artifactKey: Guid(f1d9e6cdb1eec694494f340e86748411) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Scripts/Bullet.cs using Guid(f1d9e6cdb1eec694494f340e86748411) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd93634e4b759cad8fcc5e074fdfaab99') in 0.027492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/robot_NE.png
+  artifactKey: Guid(0775c50632d6f0f4693d2f264ca541a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/robot_NE.png using Guid(0775c50632d6f0f4693d2f264ca541a5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'b075febcc309b07c4824158765a47b4c') in 0.035078 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/robot_SE.png
+  artifactKey: Guid(cadea56ea54003d468059b927cdebdf5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/robot_SE.png using Guid(cadea56ea54003d468059b927cdebdf5) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '5919925cea48bac5d3e103468f617040') in 0.046532 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/portal_NW.png
+  artifactKey: Guid(7f79f4edbf55e8d41b525e0f8b597a9b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/portal_NW.png using Guid(7f79f4edbf55e8d41b525e0f8b597a9b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'a5876f5ce3c29f325a43a2f5063f1427') in 0.039026 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksOre_SE.png
+  artifactKey: Guid(46c3d08fc8f67414e98b1a3218ac427f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksOre_SE.png using Guid(46c3d08fc8f67414e98b1a3218ac427f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7234e7b98654e780f39fc7ecdffd7f74') in 0.046155 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksSmallOre_NW.png
+  artifactKey: Guid(9f52b4fa803d1484fb5e4814400fd04f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksSmallOre_NW.png using Guid(9f52b4fa803d1484fb5e4814400fd04f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '91d2366e7de616d4a5d8df8e6e3fedf2') in 0.051569 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeRamp_SE.png
+  artifactKey: Guid(19d693f5f76b13547a1d8d7016343f03) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeRamp_SE.png using Guid(19d693f5f76b13547a1d8d7016343f03) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'dcaa85ce5bbc88330af3623b9f09a17e') in 0.050373 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalFenceDouble_SE.png
+  artifactKey: Guid(78f38c04cd80b7947962aaf46c9cc64f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalFenceDouble_SE.png using Guid(78f38c04cd80b7947962aaf46c9cc64f) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '6cc505068d90836f97c0e59fc5754f5f') in 0.067055 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileLarge_NW.png
+  artifactKey: Guid(bf9e980b1920dba4f9dfa6e53f421252) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileLarge_NW.png using Guid(bf9e980b1920dba4f9dfa6e53f421252) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'f9657a5b7259dd30205ded17187a59b9') in 0.073129 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksSmallOre_NE.png
+  artifactKey: Guid(c7760398b7ae6bd4a8a84433c0219e82) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksSmallOre_NE.png using Guid(c7760398b7ae6bd4a8a84433c0219e82) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'e50354e5635c6e06f2ca00281c4a5109') in 0.045649 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileConnectEnd_SE.png
+  artifactKey: Guid(d000d24c5b1eee54a9ad6731248b59ff) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileConnectEnd_SE.png using Guid(d000d24c5b1eee54a9ad6731248b59ff) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '02f478a4327168802b1bc531d6ada9d4') in 0.042766 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksTallOre_NE.png
+  artifactKey: Guid(c35d851e1cd8a4e488a509e5e0aa4f25) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksTallOre_NE.png using Guid(c35d851e1cd8a4e488a509e5e0aa4f25) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7008a4f97c9f8435dd0170f39cce3634') in 0.047064 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksSmall_SW.png
+  artifactKey: Guid(d28c9784d2dd1364bb025f82f26bb217) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksSmall_SW.png using Guid(d28c9784d2dd1364bb025f82f26bb217) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '71e5d28f309332cf7c5eeb203e4fb670') in 0.043977 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/satelliteDishAntenna_SW.png
+  artifactKey: Guid(b8f72e782f70e004ea280dbd02bc6649) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/satelliteDishAntenna_SW.png using Guid(b8f72e782f70e004ea280dbd02bc6649) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '6757734684d517174116f94b07581b15') in 0.079302 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocks_NE.png
+  artifactKey: Guid(0bcd2dcf9c0969f459851100c59e7511) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocks_NE.png using Guid(0bcd2dcf9c0969f459851100c59e7511) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'aa40fd6694068c2b289ef0eb94aeb0e4') in 0.044982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksSmall_NW.png
+  artifactKey: Guid(1364665c496358e4180df2f45bc96bfa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksSmall_NW.png using Guid(1364665c496358e4180df2f45bc96bfa) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '9a6a6e9ee812d7c7fa643de9b0a6a27e') in 0.040585 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/portal_SW.png
+  artifactKey: Guid(cf1ba879c9a5dab40b488775dc5b391d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/portal_SW.png using Guid(cf1ba879c9a5dab40b488775dc5b391d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '0fc06534bd22e4238a44115a8f39adb4') in 0.041230 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/rocksTallOre_NW.png
+  artifactKey: Guid(37cb2f92ba47a3e4aa35fb89fe3ab5ce) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/rocksTallOre_NW.png using Guid(37cb2f92ba47a3e4aa35fb89fe3ab5ce) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '650140f3d10034b84f980059fe266ec2') in 0.036468 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileSmall_NE.png
+  artifactKey: Guid(d08950e77f0e1f5439f6bf281036d1d7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileSmall_NE.png using Guid(d08950e77f0e1f5439f6bf281036d1d7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'cea9160705bb954b566bf9adae24484f') in 0.044392 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/robot_NW.png
+  artifactKey: Guid(6366e1547bf98864b87d0fafa60f92d7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/robot_NW.png using Guid(6366e1547bf98864b87d0fafa60f92d7) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '5a0c82ec2cf690536fcd3e87a9eb1c00') in 0.038147 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileConnectSide_NE.png
+  artifactKey: Guid(5e1ef092266d4f7478bb86b068d8c067) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileConnectSide_NE.png using Guid(5e1ef092266d4f7478bb86b068d8c067) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '433253194f1ea0c2d70a92c47381055d') in 0.038419 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileSmall_NW.png
+  artifactKey: Guid(48c955fc81a30e647b230ab2ef2f7c4d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileSmall_NW.png using Guid(48c955fc81a30e647b230ab2ef2f7c4d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '07404b72c7a9678edf8400d733f9166d') in 0.041304 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/meteorFull_NW.png
+  artifactKey: Guid(e9919b6accdd69342aa0c5ac62cc98b3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/meteorFull_NW.png using Guid(e9919b6accdd69342aa0c5ac62cc98b3) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ba2dd66ee70abf325d591f07cf473a0d') in 0.050955 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/satelliteDishLarge_SE.png
+  artifactKey: Guid(6693f68a00740c4439188b5b20d4d2f2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/satelliteDishLarge_SE.png using Guid(6693f68a00740c4439188b5b20d4d2f2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '058f32df5d4ac7510dfb027f35ac521e') in 0.041902 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft2_E.png
+  artifactKey: Guid(e800776ca34abb045815c298bd08df09) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft2_E.png using Guid(e800776ca34abb045815c298bd08df09) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'f5ec7d64e4155ba99bba7b532ffd2873') in 0.051237 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft2_NW.png
+  artifactKey: Guid(8251829d75253c34091bb2065c609e7a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft2_NW.png using Guid(8251829d75253c34091bb2065c609e7a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '12e6d696b41c78c778092e7d39d5d434') in 0.045446 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000127 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft1_SE.png
+  artifactKey: Guid(77896ca2c417c6d43b3befe945bb4d2b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft1_SE.png using Guid(77896ca2c417c6d43b3befe945bb4d2b) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '92f4ec8a60e88b57309304f56668a4ac') in 0.065962 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft1_E.png
+  artifactKey: Guid(9e6a234f24fbaa34f934fdf969f21a4e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft1_E.png using Guid(9e6a234f24fbaa34f934fdf969f21a4e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd69ee7270e08d9b7c07a8bb3a804c9e4') in 0.044678 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft1_W.png
+  artifactKey: Guid(77e41cb9b9d7c0d46aa5b61520bb7eb1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft1_W.png using Guid(77e41cb9b9d7c0d46aa5b61520bb7eb1) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'de70b0d07372aa57e9e70939d18ab127') in 0.064993 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/satelliteDish_NW.png
+  artifactKey: Guid(401cbe172ee3bdf45afa3dc132f84923) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/satelliteDish_NW.png using Guid(401cbe172ee3bdf45afa3dc132f84923) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '0966074971c5c08f2e5e11f88340f444') in 0.047064 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft1_S.png
+  artifactKey: Guid(09cb2300487e3884b8e021ab21c47aea) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft1_S.png using Guid(09cb2300487e3884b8e021ab21c47aea) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '8bf5cc0040d2dab0d029a6981130c0e8') in 0.065713 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/satelliteDish_SE.png
+  artifactKey: Guid(e541f5fe6a6f14a489335a8fd2e4562c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/satelliteDish_SE.png using Guid(e541f5fe6a6f14a489335a8fd2e4562c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '297346b1a681937719ca36b653d69506') in 0.041807 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeSplit_SE.png
+  artifactKey: Guid(0977eeb13f960db42884b3f41a81c88c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeSplit_SE.png using Guid(0977eeb13f960db42884b3f41a81c88c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '07af45f18e056e497d6c2ed57d6499a7') in 0.044471 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft4_NE.png
+  artifactKey: Guid(d48ccff28a4a5024c8c8194f9897d4f4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft4_NE.png using Guid(d48ccff28a4a5024c8c8194f9897d4f4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'e6dfd5ada394bd0111873acfdaa3c00e') in 0.071168 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft5_E.png
+  artifactKey: Guid(607034914fdfff44c9d53211db2c5d71) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft5_E.png using Guid(607034914fdfff44c9d53211db2c5d71) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '8c53b01da783401154036669619fe5ff') in 0.063541 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft4_S.png
+  artifactKey: Guid(10debeae8d36174458757f6134f2c819) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft4_S.png using Guid(10debeae8d36174458757f6134f2c819) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'ac8a1da49df36ec82e245eca4060e0ba') in 0.155440 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft3_S.png
+  artifactKey: Guid(55c51b75230902040934ac38ca4b0c5a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft3_S.png using Guid(55c51b75230902040934ac38ca4b0c5a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'c8a48fb8a73c79690ba6c47f50acd45f') in 0.076214 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft3_SW.png
+  artifactKey: Guid(46ddac4fcf227fd4897141f2318dae5e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft3_SW.png using Guid(46ddac4fcf227fd4897141f2318dae5e) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '2fe88c9b22d65c854c0825a71ab23f59') in 0.050412 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft4_SE.png
+  artifactKey: Guid(1dabaec539f84a640929c6d907a45e7c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft4_SE.png using Guid(1dabaec539f84a640929c6d907a45e7c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'bbe754c0bf76fad234cf36f9f01989a8') in 0.062783 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000116 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft6_E.png
+  artifactKey: Guid(2ce54f793de831f4a8837ee63c449648) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft6_E.png using Guid(2ce54f793de831f4a8837ee63c449648) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '7b49dec6ab95c0227d21c0ea73d447aa') in 0.105823 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft6_N.png
+  artifactKey: Guid(d6890f0eaf9d3c244834b4c99db72914) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft6_N.png using Guid(d6890f0eaf9d3c244834b4c99db72914) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '9f400a7d619aac5d9ccfd4048abb26c7') in 0.066747 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft5_SE.png
+  artifactKey: Guid(b588e2dfdc66c534caac9ce4b51e7e2c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft5_SE.png using Guid(b588e2dfdc66c534caac9ce4b51e7e2c) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'f3687c7940e9ba19191925ff7b90c8f4') in 0.081125 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft6_S.png
+  artifactKey: Guid(f95a666e95308624e95b92a64dedc0be) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft6_S.png using Guid(f95a666e95308624e95b92a64dedc0be) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '27b9e07b41644481298e6b5f860d612d') in 0.124352 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft4_SW.png
+  artifactKey: Guid(ca8c1480083c2cf479cb730c11853e20) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft4_SW.png using Guid(ca8c1480083c2cf479cb730c11853e20) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '81360cc87567e75f7e926b06c3c4e9b0') in 0.125464 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraftStand_NW.png
+  artifactKey: Guid(217df434c22a7d6408044cd1039cf4a0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraftStand_NW.png using Guid(217df434c22a7d6408044cd1039cf4a0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '752fa40303211d000f3f3ba3070d3ead') in 0.058888 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stairsLong_NW.png
+  artifactKey: Guid(4be3296ace3d2a346a56f6b63af03411) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stairsLong_NW.png using Guid(4be3296ace3d2a346a56f6b63af03411) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '96791b54beef872c55ece2002679f6bf') in 0.038143 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stairs_NW.png
+  artifactKey: Guid(e8750f7d8a0e4dd44b793c243424d3c4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stairs_NW.png using Guid(e8750f7d8a0e4dd44b793c243424d3c4) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '8c640ce17044fcc0b5bd995899f9623f') in 0.051738 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stairsLong_SW.png
+  artifactKey: Guid(77c112fbb1d433c4ea5fabf518fc9986) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stairsLong_SW.png using Guid(77c112fbb1d433c4ea5fabf518fc9986) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '24ff5a1a5d6495ae2b4c2d33a5078f64') in 0.109461 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft6_W.png
+  artifactKey: Guid(543aee4ddbde0874a99741fe9a471422) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft6_W.png using Guid(543aee4ddbde0874a99741fe9a471422) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '441d3db29685e93f5ec4e3e0c580cead') in 0.067388 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stairs_NE.png
+  artifactKey: Guid(6a1df948dc3c5d94e9c2f7ae09ebd535) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stairs_NE.png using Guid(6a1df948dc3c5d94e9c2f7ae09ebd535) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '8f82b997c13bf3e46a16efa17f7cb95e') in 0.035860 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/spaceCraft6_NW.png
+  artifactKey: Guid(538433a778ea09e46a6433a4250cf4c0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/spaceCraft6_NW.png using Guid(538433a778ea09e46a6433a4250cf4c0) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '80ff31b02521c15ea92e04bbfe99757a') in 0.042606 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeStraight_SE.png
+  artifactKey: Guid(2ed458236d825e84081907e806946955) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeStraight_SE.png using Guid(2ed458236d825e84081907e806946955) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'eac357adad18a2a2fe89b13f5e81043c') in 0.041020 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/consoleScreen_NE.png
+  artifactKey: Guid(b8487caff612f0e4db4de6ebbac27e96) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/consoleScreen_NE.png using Guid(b8487caff612f0e4db4de6ebbac27e96) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '575510799ae84204e76ecb21eaf886e0') in 0.043532 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/metalTileConnectEnd_SW.png
+  artifactKey: Guid(e94dfaebb7d11804b9c41c52472be4ad) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/metalTileConnectEnd_SW.png using Guid(e94dfaebb7d11804b9c41c52472be4ad) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd3ad379b7b5a5b8c0fb8d10bdc85eb6d') in 0.037611 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/Models/space-kit-1.0/Models/alienBones.fbx
+  artifactKey: Guid(daf2974b55c2d2c4e903744e54ce5649) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Models/alienBones.fbx using Guid(daf2974b55c2d2c4e903744e54ce5649) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '71daa24bb1b9de158ed8f66a61b9eedf') in 0.056347 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Models/space-kit-1.0/Models/alien.obj
+  artifactKey: Guid(813ce27742867dd4c9b2cc9387ff1036) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Models/alien.obj using Guid(813ce27742867dd4c9b2cc9387ff1036) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1a1d03b6ee9452c75075f73623cdd877') in 0.042996 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 26
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Models/space-kit-1.0/Models/astronaut.mtl
+  artifactKey: Guid(17a9fd9ea71f71e40ac786af8085b19d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Models/astronaut.mtl using Guid(17a9fd9ea71f71e40ac786af8085b19d) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '1af0967cc7b1bfc96339468ede798b55') in 0.013997 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Models/space-kit-1.0/Models/astronaut.fbx
+  artifactKey: Guid(1ce5b9828efe7fd43a57c97fe53d5671) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Models/astronaut.fbx using Guid(1ce5b9828efe7fd43a57c97fe53d5671) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '0dd8b5fb0f5999132f58abe13d89498c') in 0.033835 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stairs_SW.png
+  artifactKey: Guid(c265907df6e9bcd4ea2d5a9dfed33b39) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stairs_SW.png using Guid(c265907df6e9bcd4ea2d5a9dfed33b39) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '28a7b4302e7577a4897e565ce7c2624b') in 0.024570 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stationLarge_NE.png
+  artifactKey: Guid(ba36e440989eb894c969cf2e18707540) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stationLarge_NE.png using Guid(ba36e440989eb894c969cf2e18707540) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'dbfe9863e9c957931fb92cf353363580') in 0.023858 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/station_NW.png
+  artifactKey: Guid(d7bcc4422f91b874684161d2d229ce6a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/station_NW.png using Guid(d7bcc4422f91b874684161d2d229ce6a) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '0ec7417725e96e913aa2df3d2ead997f') in 0.043698 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/station_SW.png
+  artifactKey: Guid(d61914ac036fc794586764a423959e46) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/station_SW.png using Guid(d61914ac036fc794586764a423959e46) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'd8d88fc4da632945f0902b578c479610') in 0.024004 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stationLarge_SW.png
+  artifactKey: Guid(61ab495b1d931f640968f4bbc34905a8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stationLarge_SW.png using Guid(61ab495b1d931f640968f4bbc34905a8) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '376b51512af58ae161d1ec4d77f7cdea') in 0.029271 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/stationLarge_NW.png
+  artifactKey: Guid(6441ed263c046a448af05ec401abf2e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/stationLarge_NW.png using Guid(6441ed263c046a448af05ec401abf2e6) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: 'b7fcf0c659b248ed982c88ac26382849') in 0.029825 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000159 seconds.
+  path: Assets/Models/space-kit-1.0/Isometric/pipeCorner_NE.png
+  artifactKey: Guid(9da5180d6579027448fb85959c2787d2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23)
+Start importing Assets/Models/space-kit-1.0/Isometric/pipeCorner_NE.png using Guid(9da5180d6579027448fb85959c2787d2) Importer(2089858483,0ecaa5967403d082aa24f35e1b516d23) [PhysX] Initialized MultithreadedTaskDispatcher with 8 workers.
+ -> (artifact id: '3ff853a92c4bd1238f4cd7a3e0262e37') in 0.049148 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
